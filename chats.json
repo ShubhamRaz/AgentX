@@ -1,0 +1,26 @@
+{
+  "conversations": {
+    "ec8606c4-5363-4bae-af6a-3f1f0e9efce4": {
+      "id": "ec8606c4-5363-4bae-af6a-3f1f0e9efce4",
+      "title": "Welcome Chat",
+      "system": "You are a helpful assistant.",
+      "created_at": "2025-10-26T12:07:38.223884",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hi",
+          "ts": "2025-10-26T12:08:06.226342"
+        },
+        {
+          "role": "assistant",
+          "content": "(thinking...)",
+          "ts": "2025-10-26T12:08:06.226357"
+        }
+      ]
+    }
+  },
+  "current_chat": "ec8606c4-5363-4bae-af6a-3f1f0e9efce4",
+  "model_name": "deepseek-r1:1.5b",
+  "hide_response_while_thinking": true,
+  "show_internal": false
+}
